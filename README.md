@@ -8,7 +8,7 @@
 
 <br>
 
-<img src="images/circuit-schematic.webp" width="850" alt="VIGIL Smart Access Checkpoint Schematic">
+<img src="images/circuit-schematic.jpg" width="850" alt="VIGIL Smart Access Checkpoint Schematic">
 
 <br>
 
