@@ -217,7 +217,7 @@ The logging pipeline operates entirely locally, requiring only a USB connection 
 VIGIL-RFID-Access-Control/
 │
 ├── firmware/
-│   └── vigil.ino
+│   └── vigil.cpp
 │
 ├── software/
 │   └── logger.py
@@ -225,9 +225,9 @@ VIGIL-RFID-Access-Control/
 ├── documentation/
 │
 ├── images/
-│   └── circuit-schematic.webp
-│
-├── videos/
+│   └── circuit-schematic.jpeg
+│   └──vigil-prototype.jpg
+│   └──access-summary.jpeg
 │
 └── README.md
 ```
