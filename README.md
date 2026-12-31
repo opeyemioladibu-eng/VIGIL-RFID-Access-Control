@@ -8,7 +8,7 @@
 
 <br>
 <div align="center">
-  <img src="images/circuit-schematic.jpg" width="850" alt="VIGIL Smart Access Checkpoint">
+  <img src="images/vigil-prototype.jpg" width="850" alt="VIGIL Smart Access Checkpoint">
 </div>
 <br>
 
