@@ -7,9 +7,9 @@
 **An automated RFID smart access checkpoint with real-time telemetry, event logging and visualization.**
 
 <br>
-
-<img src="images/circuit-schematic.jpg" width="850" alt="VIGIL Smart Access Checkpoint Schematic">
-
+<div align="center">
+  <img src="images/circuit-schematic.jpg" width="850" alt="VIGIL Smart Access Checkpoint">
+</div>
 <br>
 
 ![ESP32-S3](https://img.shields.io/badge/Controller-ESP32--S3-blue)
